@@ -1,4 +1,4 @@
-# Ziye — Data Analyst
+# Ziye — Data Analyst/Data Engineer
 
 Transitioning into data analytics from a PMO background (IT system
 implementation). I work with SQL and Python to turn messy, real-world data into
